@@ -1,0 +1,13 @@
+up w
+down s
+left a
+right d
+area 1
+ranged 2
+heal 3
+teleport 4
+mode m
+save k
+load l
+menu q
+cheat /
